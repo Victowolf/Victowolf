@@ -48,6 +48,8 @@ Achievements   :    8× Hackathon Winner, SIH'25 Winner
                     Cardano Asia Winner, Google Summer of Code'26
 
 LinkedIn       :    linkedin.com/in/yash-hosalli-70518a336/
+
+site           :    https://www.itsmeyash.site/
 ```
 
 </td>
